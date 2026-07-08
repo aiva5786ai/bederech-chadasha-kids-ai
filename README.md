@@ -50,7 +50,7 @@
 ## 📄 רישיון
 התוכן מופץ תחת רישיון **[Creative Commons BY 4.0](LICENSE)** — מותר ללמד, להעתיק, לשכפל ולהתאים בחופשיות, עם מתן קרדיט ליוצרת.
 
-**יוצרת הקורס:** חוה רוזן · Chava Rosen
+**יוצרת הקורס:** [חוה רוזן](https://chavarosen.com) · Chava Rosen — קורסי AI למבוגרות באתר [chavarosen.com](https://chavarosen.com)
 
 ---
 
@@ -67,4 +67,4 @@ The guiding metaphor: *"AI is like a powerful car — it gets us to our destinat
 
 **License:** [CC BY 4.0](LICENSE) — free to teach, copy, and adapt with attribution.
 
-**Author:** Chava Rosen — AI educator focused on bringing AI literacy and creative empowerment to communities underrepresented in tech, including thousands of religious women and children in Israel.
+**Author:** [Chava Rosen](https://chavarosen.com) — AI educator focused on bringing AI literacy and creative empowerment to communities underrepresented in tech, including thousands of religious women and children in Israel.
